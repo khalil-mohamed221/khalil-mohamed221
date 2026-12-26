@@ -9,7 +9,7 @@ I'm a final-year engineering student in Computer Science (Data Science specializ
 | Project | What it does | My role | Measured result |
 |---|---|---|---|
 | [DressMe](https://github.com/mohamedaziz-ouertatani/DressMe) | Fashion search and a six-agent assistant in Arabic, French and English | Team project: search, benchmarking and assistant | 156 of 180 assistant responses passed automated checks |
-| [MediExplain](https://github.com/khalil-mohamed221/MediExplain) | Telegram assistant that explains prescriptions and lab reports | Lead of a five-person team | 122 of 124 fields read correctly on 10 clean, synthetic documents |
+| [MediExplain](https://github.com/khalil-mohamed221/MediExplain) | Telegram assistant that explains prescriptions and lab reports | Team project: five people | 122 of 124 fields read correctly on 10 clean, synthetic documents |
 | [AgriO](https://github.com/hendch/AgriO) | Plant disease detection, with offline classification on a phone | Team project: disease detection | 0.771 mAP@50 on validation (YOLOv8s, seven diseases) |
 | [House price MLOps](https://github.com/khalil-mohamed221/mohamed-khalil-4DS1-mlops) | Trains, compares, approves and serves models | Solo project | 0.731 R² on the test set |
 
